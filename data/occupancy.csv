@@ -5203,3 +5203,4 @@ timestamp_utc,timestamp_bratislava,occupancy,status,error,source_url
 2026-12-01T10:30:43+00:00,2026-12-01T11:30:43+01:00,45,ok,,https://www.petrzalka.sk/plavaren/
 2026-12-01T10:40:33+00:00,2026-12-01T11:40:33+01:00,42,ok,,https://www.petrzalka.sk/plavaren/
 2026-12-01T10:50:33+00:00,2026-12-01T11:50:33+01:00,46,ok,,https://www.petrzalka.sk/plavaren/
+2026-12-01T11:00:59+00:00,2026-12-01T12:00:59+01:00,40,ok,,https://www.petrzalka.sk/plavaren/
