@@ -9771,3 +9771,4 @@ timestamp_utc,timestamp_bratislava,occupancy,status,error,source_url
 2027-01-02T04:40:39+00:00,2027-01-02T05:40:39+01:00,0,ok,,https://www.petrzalka.sk/plavaren/
 2027-01-02T04:50:44+00:00,2027-01-02T05:50:44+01:00,0,ok,,https://www.petrzalka.sk/plavaren/
 2027-01-02T05:01:21+00:00,2027-01-02T06:01:21+01:00,3,ok,,https://www.petrzalka.sk/plavaren/
+2027-01-02T05:10:40+00:00,2027-01-02T06:10:40+01:00,13,ok,,https://www.petrzalka.sk/plavaren/
